@@ -1,0 +1,69 @@
+﻿<Window x:Class="RecipeManagementSuite.ViewRecipes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="View Recipes"
+        Height="450"
+        Width="600"
+        WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource WindowBackground}"
+        Foreground="{DynamicResource PrimaryText}">
+
+
+    <DockPanel Margin="10">
+
+        <!-- Top Panel: Search + Filter -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+
+            <Button Content="Print Preview" Width="100" Margin="10,0,0,0" Click="PrintPreview_Click"/>
+
+
+            <TextBox x:Name="txtSearch"
+                 Width="180"
+                 Height="26"
+                 Margin="0,0,10,0"
+                 TextChanged="Search_Changed"/>
+
+            <ComboBox x:Name="cmbFilterCategory"
+                  Width="150"
+                  Height="26"
+                  Margin="0,0,10,0"
+                  SelectionChanged="Filter_Changed"/>
+
+            <Button Content="Refresh"
+                Width="80"
+                Click="Refresh_Click"/>
+        </StackPanel>
+
+        <!-- Data Table -->
+        <DataGrid x:Name="dataGridRecipes"
+          AutoGenerateColumns="False"
+          IsReadOnly="True">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Category" Binding="{Binding Category}" Width="*"/>
+                <DataGridTextColumn Header="Ingredients" Binding="{Binding Ingredients}" Width="2*"/>
+                <DataGridTextColumn Header="Instructions" Binding="{Binding Instructions}" Width="2*"/>
+
+                <DataGridTemplateColumn Header="Actions" Width="140">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                <Button Content="Edit"
+                                Width="50"
+                                Margin="0,0,5,0"
+                                Click="EditRecipe_Click"/>
+                                <Button Content="Delete"
+                                Width="60"
+                                Click="DeleteRecipe_Click"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+
+    </DockPanel>
+
+</Window>
