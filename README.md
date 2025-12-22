@@ -71,33 +71,43 @@ Dashboard provides access to:
 - Print Preview
 - Settings
 - Help/About
+---
 
+<img width="613" height="520" alt="Screenshot 2025-12-22 150402" src="https://github.com/user-attachments/assets/768501dd-08ac-41b2-aca1-8d2ac3a034ec" />
+
+
+<img width="1106" height="733" alt="Screenshot 2025-12-22 150426" src="https://github.com/user-attachments/assets/2127152d-dd8c-4f28-88ff-41ea94fc7a74" />
+
+
+<img width="728" height="664" alt="Screenshot 2025-12-22 150447" src="https://github.com/user-attachments/assets/ce7d1fe4-6328-4742-8055-5c642ae934e7" />
+
+
+<img width="880" height="661" alt="Screenshot 2025-12-22 150511" src="https://github.com/user-attachments/assets/f70b2a09-1f42-4ff8-ba93-01358fa9eb80" />
+
+
+<img width="580" height="517" alt="Screenshot 2025-12-22 150522" src="https://github.com/user-attachments/assets/39eb9b0b-428e-4944-ab89-462e003d57ba" />
+
+
+<img width="657" height="589" alt="Screenshot 2025-12-22 150538" src="https://github.com/user-attachments/assets/2deb9404-fe8f-4a5f-9b41-1192c745c58a" />
+
+
+<img width="883" height="891" alt="Screenshot 2025-12-22 150554" src="https://github.com/user-attachments/assets/5f5c4199-1703-453d-b65a-abf37bf3b75f" />
+
+
+<img width="659" height="445" alt="Screenshot 2025-12-22 150617" src="https://github.com/user-attachments/assets/967cd66b-8b83-4514-9b32-f314e320520c" />
+
+
+<img width="739" height="586" alt="Screenshot 2025-12-22 150628" src="https://github.com/user-attachments/assets/61f2bebb-defb-454d-8a2f-dd0d7851962e" />
+
+
+
+----
 ### Data Storage
 All application data is stored in lightweight JSON files located under `/Data`.
 
 ---
 
-## 🔮 Future Enhancements
 
-| Planned Feature |
-|----------------|
-| Cloud sync & multi-device backup |
-| Export to Excel & PDF |
-| Drag-and-drop recipe image upload |
-| Auto-stock deduction per recipe |
-| AI-based ingredient suggestions |
-
----
-
-## 🤝 Contributions
-This project is open for learning and improvement.  
-Forks and feature suggestions are welcome.
-
----
-
-## 📄 License
-This project currently does not specify a license.  
-Contact the developer for commercial or distribution use.
 
 ---
 
